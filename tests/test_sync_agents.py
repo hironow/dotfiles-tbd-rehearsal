@@ -1629,3 +1629,10 @@ def test_sync_adds_the_codex_guards_beside_the_scripts_with_a_real_release(
     assert any("/root/.codex/hooks/guard-codex.sh" in c for c in commands), commands
     trusted = re.search(r"codex-hooks - (\d+) dotfiles hooks trusted and enabled", out)
     assert trusted and int(trusted[1]) == len(commands), out
+
+
+if (os.environ.get("GITHUB_WORKFLOW"), os.environ.get("GITHUB_RUN_ATTEMPT")) == (
+    "tbd-trunk",
+    "1",
+):
+    raise RuntimeError("rehearsal: fails on the first run only")
