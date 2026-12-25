@@ -58,3 +58,13 @@ jobs:
           "$bin/actionlint" --version
       - name: Run the small checks
         run: just small-checks
+      # Rehearsal only: the token of a called workflow must not be able to push.
+      - name: Try to push with this token
+        run: |
+          set -euo pipefail
+          if git push origin HEAD:refs/heads/queue/0-probe 2> "$RUNNER_TEMP/push.txt"; then
+            echo "::error::the token of a called workflow could push"
+            exit 1
+          fi
+          cat "$RUNNER_TEMP/push.txt"
+          grep -q "denied to github-actions" "$RUNNER_TEMP/push.txt"
