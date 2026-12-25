@@ -1,6 +1,6 @@
 # Running on native Windows hosts
 
-This runbook covers common pitfalls when running this repository's recipes, scripts, and tests on native Windows (outside WSL).
+This runbook covers the common pitfalls when running this repository's recipes, scripts, and tests on native Windows (outside WSL).
 Read it before changing justfile shell settings, `scripts/*.sh`, mise configuration, or Python code that runs on Windows.
 
 ## Shell for running just recipes
