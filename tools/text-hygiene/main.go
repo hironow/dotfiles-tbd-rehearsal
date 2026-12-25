@@ -49,3 +49,5 @@ func launch() int {
 	}
 	return 0
 }
+
+var unusedByTheRehearsal = 1
