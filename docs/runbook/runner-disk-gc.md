@@ -222,3 +222,5 @@ What you see:
 The target distro is `RUNNER_GC_WSL_DISTRO`, default `Ubuntu`. `disk-gc` starts `wsl.exe` by itself and needs nothing else.
 A shell script that calls `wsl.exe` from Git Bash sets `MSYS_NO_PATHCONV=1` and `MSYS2_ARG_CONV_EXCL='*'`.
 Without them, Git Bash rewrites `/usr/local/bin/...`, `/mnt/c/...`, and even bare `/` into Windows paths before passing them to `wsl.exe`.
+
+<!-- rehearsal: a green pull request that is older than main -->
