@@ -1,7 +1,7 @@
 //go:build ignore
 
 // File-mode compatibility entry for go run tools/text-hygiene/main.go.
-// The module binary (go build .) does not contain or need this launcher.
+// The module binary (go build .) neither contains nor needs this launcher.
 package main
 
 import (
