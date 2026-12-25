@@ -159,3 +159,5 @@ Follow these rules when writing code:
 - Git Bash's `$OSTYPE` is either `msys` or `cygwin` depending on the Git for Windows version. Identify WSL by checking that it is not `linux-gnu`.
 - Add `.exe` to binaries built in Go tests on Windows.
 - Pin byte-compared artifacts (recorded corpora, hash-recorded files) to `text eol=lf` in `.gitattributes` (enforced by `tests/unit/test_gitattributes_eol.py`).
+
+<!-- rehearsal: landed Windows -->
