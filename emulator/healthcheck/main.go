@@ -9,6 +9,7 @@ import (
 	"time"
 )
 
+// connectTimeout is how long one probe may take.
 const connectTimeout = 2 * time.Second
 
 func run(ctx context.Context, args []string, stderr io.Writer) int {
